@@ -13,8 +13,8 @@ import org.springframework.kafka.support.serializer.JsonDeserializer;
 import java.util.HashMap;
 import java.util.Map;
 
+@Profile("kafka")
 @Configuration
-@EnableKafka
 public class KafkaConsumerConfig {
 
     @Bean
