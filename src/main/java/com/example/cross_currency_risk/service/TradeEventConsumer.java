@@ -7,10 +7,9 @@ import io.micrometer.core.instrument.Counter;
 import io.micrometer.core.instrument.MeterRegistry;
 import org.springframework.kafka.annotation.KafkaListener;
 import org.springframework.stereotype.Service;
-
+@Profile("kafka")
 @Service
 public class TradeEventConsumer {
-
     private final ExposureService exposureService;
     private final ProcessedEventRepository processedEventRepository;
     private final Counter consumedEvents;
