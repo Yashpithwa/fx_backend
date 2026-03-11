@@ -4,6 +4,9 @@ import com.example.cross_currency_risk.event.TradeApprovedEvent;
 import org.springframework.kafka.core.KafkaTemplate;
 import org.springframework.stereotype.Service;
 
+import org.springframework.context.annotation.Profile;
+
+@Profile("kafka")
 @Service
 public class TradeEventProducer {
 
